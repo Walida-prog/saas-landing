@@ -1,0 +1,17 @@
+<svg width="180" height="40" viewBox="0 0 180 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"></stop>
+      <stop offset="100%" stop-color="#06B6D4"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon -->
+  <circle cx="20" cy="20" r="16" fill="url(#grad)"></circle>
+  <path d="M14 22 L26 14 L22 26 Z" fill="white"></path>
+
+  <!-- Text -->
+  <text x="45" y="26" font-family="Inter, Arial, sans-serif" font-size="18" fill="#FFFFFF" font-weight="600">
+    FlowPilot
+  </text>
+</svg>
